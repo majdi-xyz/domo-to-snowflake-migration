@@ -86,7 +86,7 @@ def model(dbt, session):
 
 | Data type | `materialized` | `unique_key` |
 |---|---|---|
-| Transactional (orders, scans) | `incremental` | Composite: `["ORDER_ID", "LINE_ID"]` |
+| Transactional (orders, events) | `incremental` | Composite: `["ORDER_ID", "LINE_ID"]` |
 | Reference (products, categories) | `table` | Not needed |
 | Reports / summaries | `table` | Not needed |
 

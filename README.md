@@ -113,7 +113,7 @@ AS EXECUTE DBT PROJECT ... args='run --target prod --select tag:raw_provider';
 
 | Data type | Materialization | Why |
 |---|---|---|
-| Transactional (orders, scans, receipts) | `incremental` | Only fetch new rows each run |
+| Transactional (orders, events, receipts) | `incremental` | Only fetch new rows each run |
 | Reference (products, categories, templates) | `table` | Small dataset, full replace is fine |
 | Reports / summaries | `table` | Aggregated data, full replace with date filter |
 

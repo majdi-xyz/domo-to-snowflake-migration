@@ -113,8 +113,8 @@ def model(dbt, session):
 
 # ── GOTCHAS ──────────────────────────────────────────────────
 #
-# 1. Financial report endpoints (reportTurnoverBy...) may return
-#    Python datetime.date objects instead of SOAP date types.
+# 1. Some SOAP endpoints may return Python datetime.date objects
+#    instead of SOAP date types.
 #    Use str(fd) which gives "2025-03-27" format.
 #
 # 2. Don't wrap SOAP body params in <request>...</request> —
